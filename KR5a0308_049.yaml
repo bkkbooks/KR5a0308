@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR5a0308/krp/v1/juan/49
+seq: 49
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 歷世真仙體道通鑑卷之四十七
+  hash: sha256:dc1bd2b20f6516155115435b7a4b7c75f6aa7c66369ea1b9005f05e816bdea2f
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5a0308_HFL_049-001a, image: hfl/0147/0147-134.png}
+metadata:
+  title: 歷世真仙體道通鑑
+  edition:
+    short: krp
+  base_edition: HFL
+  date: '2015-08-28 23:44:44.128526'
+  source:
+    repository: kanripo
+    path: KR5a0308/KR5a0308_049.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:eb297d71ef923997a7d00cc90905e3d36be19252473885163244ce0053673d65

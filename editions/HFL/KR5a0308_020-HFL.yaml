@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR5a0308/HFL/v1/juan/20
+seq: 20
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 歷世眞仙體道通鑑卷之十九
+  hash: sha256:f9c554a8a25a9e307cdf83831249ca3da6d090c30e1640d5c178a4aa6ba85a2f
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5a0308_HFL_020-001a, image: hfl/0142/0142-138.png}
+metadata:
+  title: 歷世真仙體道通鑑
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+  date: '2015-08-28 23:44:44.128526'
+  source:
+    repository: kanripo
+    path: KR5a0308/KR5a0308_020.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:f6de841c9af4a1b0e9f90a9962e5ecfd4f712e9d21419a42b349155d320f7dfb

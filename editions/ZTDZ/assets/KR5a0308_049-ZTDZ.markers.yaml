@@ -1,0 +1,35 @@
+canonical_identifier: bkk:krp/KR5a0308/ZTDZ/v1/markers/49
+seq: 49
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR5a0308_ZTDZ_049-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR5a0308_SJB_049-050373c01}
+  - {type: paragraph-break, offset: 13, content: '
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      ', id: KR5a0308_ZTDZ_049-bkkp1}
+  back: []
+hash: sha256:ee1b75eb761c97514eeca97f3b0bc3a2774485a1655e46f8216ee5ac6ed4de92

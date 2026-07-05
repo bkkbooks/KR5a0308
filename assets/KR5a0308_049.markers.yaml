@@ -8,7 +8,6 @@ markers:
       ', id: KR5a0308_krp_049-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR5a0308_HFL_049-001a01}
   - {type: page-break, offset: 0, content: '', id: KR5a0308_SJB_049-050373c, image: sjb/05/050373c.png}
-  - {type: substitution, offset: 2, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3262}}
   - {type: 'kr:newline', offset: 13, content: '
 
       ', id: KR5a0308_krp_049-bkkkrnewl2}
@@ -74,4 +73,4 @@ markers:
 
       ', id: KR5a0308_krp_049-bkkkrnewl22}
   back: []
-hash: sha256:17cab0fc5f3882d8749ece411043e95ca20f00430d351981ead0921ac3083fc4
+hash: sha256:e300f92ec37c31e4f9064c5ca92a968efdf3ae3d76ad190b9360b1d52f0cb3e1

@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 歷世真仙體道通鑑卷之十九
-  hash: sha256:6ff480ed0a2059e9b9f3ee30f2c0715eef0979fbd94031497a42d6dac30fff4c
+  text: 歷世眞仙體道通鑑卷之十九
+  hash: sha256:f9c554a8a25a9e307cdf83831249ca3da6d090c30e1640d5c178a4aa6ba85a2f
   markers:
   - {type: page-break, offset: 0, content: '', id: KR5a0308_HFL_020-001a, image: hfl/0142/0142-138.png}
 metadata:
@@ -23,4 +23,4 @@ metadata:
     YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
     HFL: http://img.kanripo.org/daoist/ztdz/
     WYG: http://img.kanripo.org/general/skqs/wyg/
-hash: sha256:ab5addc9460a35450f8cf496e2aadb3d23632a29756eb54748ebd99bf4b18300
+hash: sha256:769ec5cac691a8bb97307510536ab3eb9f5f0d67152c2891f1a3f39bb02d8edb

@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 歷世真仙體道通鑑卷之四十七
-  hash: sha256:dc1bd2b20f6516155115435b7a4b7c75f6aa7c66369ea1b9005f05e816bdea2f
+  text: 歷世眞仙體道通鑑卷之四十七
+  hash: sha256:a13e898ab9418841473badf05392e52adb05d6e6514cf24f3db8b2f5f7c7c38b
   markers:
   - {type: page-break, offset: 0, content: '', id: KR5a0308_HFL_049-001a, image: hfl/0147/0147-134.png}
 metadata:
@@ -23,4 +23,4 @@ metadata:
     YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
     HFL: http://img.kanripo.org/daoist/ztdz/
     WYG: http://img.kanripo.org/general/skqs/wyg/
-hash: sha256:eb297d71ef923997a7d00cc90905e3d36be19252473885163244ce0053673d65
+hash: sha256:e06097a284e29544eb087108cf3706b9da62c105d85d05d6828095f43a1abbea

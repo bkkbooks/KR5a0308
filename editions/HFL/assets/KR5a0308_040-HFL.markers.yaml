@@ -13,6 +13,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR5a0308_HFL_040-001a02}
   - {type: indent, offset: 0, content: 　, id: KR5a0308_HFL_040-bkkind1}
   - {type: punctuation, offset: 0, content: (, id: KR5a0308_HFL_040-bkkpn1}
+  - {type: voice, offset: 0, length: 15, name: note, id: n1}
   - {type: punctuation, offset: 15, content: ), id: KR5a0308_HFL_040-bkkpn2}
   - {type: 'kr:newline', offset: 15, content: '
 
@@ -602,6 +603,7 @@ markers:
       ', id: KR5a0308_HFL_040-bkkkrnewl147}
   - {type: line-break, offset: 2186, content: '', id: KR5a0308_HFL_040-007b05}
   - {type: punctuation, offset: 2196, content: (, id: KR5a0308_HFL_040-bkkpn3}
+  - {type: voice, offset: 2196, length: 105, name: note, id: n2}
   - {type: punctuation, offset: 2203, content: /, id: KR5a0308_HFL_040-bkkpn4}
   - {type: punctuation, offset: 2210, content: ), id: KR5a0308_HFL_040-bkkpn5}
   - {type: 'kr:newline', offset: 2210, content: '
@@ -635,6 +637,7 @@ markers:
       ', id: KR5a0308_HFL_040-bkkkrnewl152}
   - {type: line-break, offset: 2304, content: '', id: KR5a0308_HFL_040-007b10}
   - {type: punctuation, offset: 2309, content: (, id: KR5a0308_HFL_040-bkkpn15}
+  - {type: voice, offset: 2309, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 2311, content: /, id: KR5a0308_HFL_040-bkkpn16}
   - {type: punctuation, offset: 2313, content: ), id: KR5a0308_HFL_040-bkkpn17}
   - {type: 'kr:newline', offset: 2323, content: '
@@ -969,6 +972,7 @@ markers:
       ', id: KR5a0308_HFL_040-bkkkrnewl234}
   - {type: line-break, offset: 3513, content: '', id: KR5a0308_HFL_040-011b04}
   - {type: punctuation, offset: 3524, content: (, id: KR5a0308_HFL_040-bkkpn18}
+  - {type: voice, offset: 3524, length: 12, name: note, id: n4}
   - {type: punctuation, offset: 3530, content: /, id: KR5a0308_HFL_040-bkkpn19}
   - {type: punctuation, offset: 3536, content: ), id: KR5a0308_HFL_040-bkkpn20}
   - {type: 'kr:newline', offset: 3536, content: '
@@ -1619,4 +1623,4 @@ markers:
 
       ', id: KR5a0308_HFL_040-bkkkrnewl395}
   back: []
-hash: sha256:e97cbbce88c220d28f6de9c388f506b08a85ff8cb924b0ac8465c88c3d0d799f
+hash: sha256:16766f7e1291687d6207d0aabffec424c2e4d2bd02875f9a2fa5a631564dbe01

@@ -13,6 +13,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR5a0308_SJB_051-050380c02}
   - {type: indent, offset: 0, content: 　, id: KR5a0308_ZTDZ_051-bkkind1}
   - {type: punctuation, offset: 0, content: (, id: KR5a0308_ZTDZ_051-bkkpn1}
+  - {type: voice, offset: 0, length: 15, name: note, id: n1}
   - {type: punctuation, offset: 15, content: ), id: KR5a0308_ZTDZ_051-bkkpn2}
   - {type: 'kr:newline', offset: 15, content: '
 
@@ -397,6 +398,7 @@ markers:
       ', id: KR5a0308_ZTDZ_051-bkkp5}
   - {type: line-break, offset: 1412, content: '', id: KR5a0308_SJB_051-050382a11}
   - {type: punctuation, offset: 1423, content: (, id: KR5a0308_ZTDZ_051-bkkpn3}
+  - {type: voice, offset: 1423, length: 5, name: note, id: n2}
   - {type: punctuation, offset: 1426, content: /, id: KR5a0308_ZTDZ_051-bkkpn4}
   - {type: punctuation, offset: 1428, content: ), id: KR5a0308_ZTDZ_051-bkkpn5}
   - {type: 'kr:newline', offset: 1431, content: '
@@ -1328,6 +1330,7 @@ markers:
       ', id: KR5a0308_ZTDZ_051-bkkkrnewl307}
   - {type: line-break, offset: 4975, content: '', id: KR5a0308_SJB_051-050385c08}
   - {type: punctuation, offset: 4979, content: (, id: KR5a0308_ZTDZ_051-bkkpn6}
+  - {type: voice, offset: 4979, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 4981, content: /, id: KR5a0308_ZTDZ_051-bkkpn7}
   - {type: punctuation, offset: 4983, content: ), id: KR5a0308_ZTDZ_051-bkkpn8}
   - {type: 'kr:newline', offset: 4994, content: '
@@ -1494,6 +1497,7 @@ markers:
       ', id: KR5a0308_ZTDZ_051-bkkkrnewl345}
   - {type: line-break, offset: 5607, content: '', id: KR5a0308_SJB_051-050386b06}
   - {type: punctuation, offset: 5617, content: (, id: KR5a0308_ZTDZ_051-bkkpn9}
+  - {type: voice, offset: 5617, length: 14, name: note, id: n4}
   - {type: punctuation, offset: 5624, content: /, id: KR5a0308_ZTDZ_051-bkkpn10}
   - {type: punctuation, offset: 5631, content: ), id: KR5a0308_ZTDZ_051-bkkpn11}
   - {type: 'kr:newline', offset: 5631, content: '
@@ -1879,4 +1883,4 @@ markers:
 
       ', id: KR5a0308_ZTDZ_051-bkkp24}
   back: []
-hash: sha256:7d0670fb3a57bd61c2813e0190152d5f2bacb4dc5280eae74996411f5d59d926
+hash: sha256:a864fea3996966e4b7cf2ea034a7dbd6cdc1878f33f0cf2c6ebcddc4ca0fc49c

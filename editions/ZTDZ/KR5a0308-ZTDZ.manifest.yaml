@@ -23,7 +23,7 @@ entity_encoding:
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 assets:
   parts:
-  - {seq: 0, filename: KR5a0308_000-ZTDZ.yaml, hash: 'sha256:4c85e2363ad9a929b562413b017fe8dd2b7fa9d171b25388c26defc8482c3621'}
+  - {seq: 0, filename: KR5a0308_000-ZTDZ.yaml, hash: 'sha256:1b99dbafc23b42efb4db358b9a2426d843346e49c87f75460de8ddf43d735986'}
   - {seq: 1, filename: KR5a0308_001-ZTDZ.yaml, hash: 'sha256:d640c355769f7d0e9faccdd71819fef63fb90be4423be23dc109ad669ccd9b17'}
   - {seq: 2, filename: KR5a0308_002-ZTDZ.yaml, hash: 'sha256:e076b6bc75b3685b11fa28533f0f692f578bbe1c018b09fc11fc929e637e9e42'}
   - {seq: 3, filename: KR5a0308_003-ZTDZ.yaml, hash: 'sha256:2b61a8a7edffa98f070b4a143aa1eb66ea17e45c3f7d605633684328db75bcdf'}
@@ -80,7 +80,7 @@ assets:
   - {seq: 54, filename: KR5a0308_054-ZTDZ.yaml, hash: 'sha256:f7b459ba12fbe8651621ddbe7253667e248eb4f73a29e55fe15374a0b886bbcb'}
   - {seq: 55, filename: KR5a0308_055-ZTDZ.yaml, hash: 'sha256:f84aa06a4d646c6f2028adc8da6d186f45f68b3ec86fb04547b7c29b5cad80c9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5a0308_000-ZTDZ.markers.yaml, hash: 'sha256:7cb4368709dde89096243982e5e3b414a33817222f04cfee8445d08d2e16adfd'}
+  - {seq: 0, role: markers, filename: assets/KR5a0308_000-ZTDZ.markers.yaml, hash: 'sha256:70a0cdd453a972a6c3d6f715baed8b5357a3c6c29d738977ac6bdc7f7beb882c'}
   - {seq: 1, role: markers, filename: assets/KR5a0308_001-ZTDZ.markers.yaml, hash: 'sha256:5916bff1cfd7dba22a0b9588b91b0bca9656eba5bf970e07864fc18414dee9d1'}
   - {seq: 2, role: markers, filename: assets/KR5a0308_002-ZTDZ.markers.yaml, hash: 'sha256:af2d7ec8d4fa886ad49783f2b0e2a28b99a26ed172cc08e9f7f7107fa4ba1acf'}
   - {seq: 3, role: markers, filename: assets/KR5a0308_003-ZTDZ.markers.yaml, hash: 'sha256:ed7c4b2f4186eaf75107704bd2eb628d73b184615f8f051fbd1a79bc79e1feea'}
@@ -142,8 +142,8 @@ table_of_contents:
     marker_id: KR5a0308_SJB_000-050099a
     span:
     - body
-    - 0
-    - 1612
+    - 2104
+    - 3716
   label: juan 000
   type: section
   level: 1
@@ -697,4 +697,4 @@ table_of_contents:
   label: juan 055
   type: section
   level: 1
-hash: sha256:4a7e305581b372109c6445c45d9b819b9c86235a145d7cd6ee1101d2a88aa9a7
+hash: sha256:996ff7b8250d2329a8d180ce26b1d6aaa437e2193b028f4b11e255c08a3378ee
